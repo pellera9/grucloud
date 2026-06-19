@@ -23,7 +23,7 @@
     "typescript": "3.5.3"
   },
   "devDependencies": {
-    "aws-cdk-lib": "2.91.0",
+    "aws-cdk-lib": "2.246.0",
     "constructs": "10.2.69",
     "sst": "^2.24.27"
   }
