@@ -25,7 +25,7 @@
     "@types/js-yaml": "3.12.1",
     "@types/mocha": "9.0.0",
     "@types/prettier": "2.3.0",
-    "js-yaml": "4.1.0",
+    "js-yaml": "4.1.1",
     "json-schema-ref-parser": "6.1.0",
     "mocha": "10.2.0",
     "mocha-junit-reporter": "2.2.0",
